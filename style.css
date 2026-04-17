@@ -1,0 +1,45 @@
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+.contenedor-portafolio {
+    background-color: white;
+    width: 330px;
+    margin: 60px auto;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+h1 {
+    color: navy;
+}
+
+p {
+    font-size: 18px;
+    color: gray;
+}
+
+h2 {
+    color: black;
+}
+
+ul {
+    list-style: none;
+    padding: 0;}
+
+a {
+    text-decoration: none;
+    color: blue;
+    background-color: aliceblue;
+    margin: 10px;
+    padding: 10px;
+    display: block;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: green;
+    transform: scale(1.02);
+}
